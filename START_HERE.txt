@@ -1,4 +1,4 @@
-YOLO Dent Inspector â€” QUICK START
+YOLO Dent Inspector - QUICK START
 ================================
 
 1. Open this project folder in VS Code.

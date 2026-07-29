@@ -1,5 +1,5 @@
 {
-  "name": "pdr-dent-inspector",
+  "name": "yolo-dent-inspector",
   "version-string": "1.0.0",
   "dependencies": [
     "opencv4"

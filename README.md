@@ -146,3 +146,8 @@ models\dent_model.onnx      Trained one-class YOLO model
 - Real deployment needs labelled vehicle images, negative examples, varied lighting, independent evaluation, and likely segmentation or 3D information.
 
 Possible extensions include scratches, cracks, paint damage, broken parts, multiple camera-calibration profiles, segmentation, and depth estimation.
+## Build troubleshooting
+
+If vcpkg is already installed in another folder, provide its path:
+
+    .\setup_windows.ps1 -VcpkgRoot "C:\path\to\vcpkg"
