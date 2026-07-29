@@ -1,0 +1,35 @@
+# CMake and Visual Studio
+/build/
+/build-release/
+/.vs/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.lib
+
+# Generated application output
+/output/*
+!/output/.gitkeep
+/output_*/
+
+# Generated training files
+/synthetic_dataset/
+/runs/
+*.pt
+
+# Generated test images
+/images/new_test_*.jpg
+
+# Python environments and cache
+/.venv/
+/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/

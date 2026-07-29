@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run YOLO dent detector",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\bin\\Debug\\dent_inspector.exe",
+      "args": [
+        "--input", "${workspaceFolder}\\images\\sample_car_panel.png",
+        "--model", "${workspaceFolder}\\models\\dent_model.onnx",
+        "--classes", "${workspaceFolder}\\config\\classes.txt",
+        "--output-dir", "${workspaceFolder}\\output"
+      ],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}

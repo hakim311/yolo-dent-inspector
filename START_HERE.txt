@@ -1,0 +1,20 @@
+YOLO Dent Inspector â€” QUICK START
+================================
+
+1. Open this project folder in VS Code.
+2. Open PowerShell in the project root.
+3. Build:
+
+   Set-ExecutionPolicy -Scope Process Bypass
+   .\setup_windows.ps1
+
+4. Run the sample:
+
+   .\run_yolo.bat
+
+5. Open:
+
+   output\sample_car_panel_annotated.jpg
+   output\sample_car_panel_report.json
+
+The included model is trained on synthetic data and is not a production detector.
